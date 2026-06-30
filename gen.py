@@ -13,8 +13,8 @@ majors = ['Computer Science', 'Business Administration', 'Biology', 'Psychology'
 
 # 1. Generate Demographics & Admissions (Bronze)
 students = []
-for i in range(1, num_students + 1):
-    student_id = f"STU{100000 + i}"
+for i in range(1, num_students + 1): # what does this do? ans: This loop iterates from 1 to the total number of students (500 in this case). For each iteration, it generates a unique student ID by adding the loop index `i` to 100000, ensuring that student IDs start from "STU100001" and increment sequentially. The loop also creates a dictionary for each student with their demographics and admissions information, which is then appended to the `students` list.
+    student_id = f"STU{100000 + i}" # what does this do? ans: This line generates a unique student ID for each student by concatenating the string "STU" with a number that starts at 100001 and increments by 1 for each student. For example, the first student will have the ID "STU100001", the second will have "STU100002", and so on, up to "STU100500" for the 500th student. This ensures that each student has a distinct identifier in the dataset.
     # Introduce messy data: 2% null high school GPAs
     hs_gpa = round(random.uniform(2.5, 4.0), 2) if random.random() > 0.02 else None
     
